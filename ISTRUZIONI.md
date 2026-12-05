@@ -1,68 +1,28 @@
-# Gormiti Checklist App — v19
+# Gormiti Checklist v43 — istruzioni rapide
 
-Versione aggiornata con mancolista Plastic Cards in ordine album ufficiale, raggruppamento delle doppie carte per personaggio e card pulite con sola frazione di completamento.
+Questa versione mantiene le spunte Personaggio / Carta, le 15 serie principali, la sezione Speciali di ogni serie e tutte le altre collezioni della v42.
 
-## File da caricare su GitHub
-Sostituisci nella root del repository questi 6 file:
+## Per installare/aggiornare il sito GitHub Pages
 
-- index.html
-- manifest.webmanifest
-- service-worker.js
-- icon-192.png
-- icon-512.png
-- ISTRUZIONI.md
+1. Apri la cartella del repository sul computer.
+2. Estrai questo ZIP e copia **tutti i file e tutte le cartelle** nella radice del repository, incluse `anteprime/`, `artwork-scaricati/` e `.github/workflows/`.
+3. Con GitHub Desktop esegui **Commit to main** e **Push origin**.
+4. Riapri Gormiti Checklist su Chrome. Se occorre, aggiorna la pagina.
 
-Poi fai commit e push con GitHub Desktop.
+**Prima di aggiornare esporta sempre il backup JSON delle spunte.** I dati della collezione sono conservati in localStorage e non vengono sostituiti dai file dell'aggiornamento, ma il backup serve in caso di reinstallazione.
 
+## Artworks dal Gormiti Wiki Italia
 
-Versione v20: etichette Normale/Speciale su Metal e Plastic, e fallback immagini rinforzato su tutte le mancoliste.
+Leggi **LEGGIMI-V43.md** per usare la raccolta automatica delle immagini tramite GitHub Actions oppure dal computer.
 
+**Stato attuale:** le 252 schede Cartoon–Luxion hanno link al wiki e un sistema di immagini originali locali, ma gli artwork originali non sono ancora scaricati. La app mostra ancora le vecchie anteprime provvisorie finché i file non vengono recuperati e verificati. Non pubblicare immagini da terzi senza controllare i diritti di riutilizzo.
 
-Versione v21: aggiunge sezione Speciale con Gormiti Magazine, Carte fluo, Mini Gormiti e bordo oro al 100%.
+## Come funzionano le immagini
 
+Per le serie Cartoon, Elemental Fusion, Eclissi Suprema, Titanium, Neorganic, Morphogenesis e Luxion, l'app usa in ordine:
 
-Versione v22: anteprime personalizzate per Gormiti Magazine, Carte fluo, Mini Gormiti e liste Battle/Metal/Plast; miniature magazine con card dedicata.
+1. Un artwork personalizzato che hai caricato con il telefono (memorizzato in IndexedDB).
+2. Un artwork locale salvato dal downloader e registrato in `artwork-manifest.json`.
+3. L'anteprima provvisoria precedente in `anteprime/`.
 
-
-Versione v23: anteprime reali per Speciale (Magazine, Fluo, Mini) e miniature fluo con sfondo più neutro.
-
-
-Versione v24: corretta la mancolista Mini Gormiti. Restano solo 4 serie fino a Final Evolution (Seconda Serie, Glow in the Dark, Terza Serie, Mythos) e Terza Serie/Mythos sono stati ridotti ai personaggi mostrati nei riferimenti inviati.
-
-Versione v24.1: pacchetto corretto con tutti e 6 i file, inclusi manifest e service-worker con cache aggiornata.
-
-
-Versione v25: corrette Terza Serie e Mythos dei Mini Gormiti secondo elenco Mini Gormiti su Gormiti Wiki Italia/Fandom.
-
-
-Versione v26: aggiunte alle MANCOLISTE le serie Cartoon, Elemental Fusion, Eclissi Suprema, Titanium, Neorganic, Morphogenesis e Luxion, con spunte Personaggio e Carta.
-
-
-Versione v28: aggiunte immagini visibili per i Gormiti delle nuove serie nelle mancoliste e anteprime serie che danno priorità all'immagine del personaggio.
-
-
-Versione v29: corrette le immagini della serie Cartoon usando i riferimenti inviati dall'utente dal sito Gormiti Fandom.
-
-
-Versione v30: corrette le immagini della serie Elemental Fusion usando i riferimenti inviati dall'utente.
-
-
-Versione v31: aggiunte le immagini corrette dei Gormiti della serie Eclissi Suprema.
-
-
-Versione v32: aggiunte le immagini corrette dei Gormiti della serie Titanium.
-
-
-Versione v33: aggiunte le immagini corrette per la serie Neorganic dalle schermate fandom fornite.
-
-
-Versione v34: aggiornate le immagini corrette per Morphogenesis e Luxion usando le schermate fandom fornite (i personaggi senza screenshot specifico, come alcuni Senza Popolo di Luxion, restano invariati).
-
-
-Versione v35: anteprima delle nuove serie impostata sul primo Gormito della serie; aggiunta spunta Slime Orb ai Signori Titanium che la prevedono, escluso Magmion.
-
-
-Versione v40: ripristinate immagini dalla versione stabile precedente per evitare artefatti/corruzione; aggiornati i controlli speciali: Slime Orb solo Signori Titanium, Versione umana per Signori Elemental Fusion, Senza armatura per Signori Eclissi Suprema, Superpotere per Signori Neorganic.
-
-
-Versione v41: corretti i controlli speciali. Titanium: Slime Orb solo per i Signori del popolo (incluso Magmion, escluso Armageddon). Elemental Fusion: Versione umana solo per i Signori di Terra/Foresta/Mare/Aria; aggiunta Versione trasparente per Mutevole Sandis, Bu-Bamboo l'Urlante Solitario, Mollusco il Visionario, Freccialata la Protettrice e Furia Lavica la Testarda. Neorganic: Superpotere solo per i Signori di Terra/Foresta/Mare/Aria.
+Il **backup JSON salva le spunte, non le immagini personali** che sono state caricate nel telefono con IndexedDB.
