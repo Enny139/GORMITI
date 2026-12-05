@@ -2,7 +2,7 @@
   "name": "Gormiti Checklist",
   "short_name": "Gormiti",
   "description": "Checklist personale per la collezione Gormiti e simulatore di carte.",
-  "start_url": "./index.html?v=46",
+  "start_url": "./index.html?v=47",
   "scope": "./",
   "display": "standalone",
   "background_color": "#f3eee7",

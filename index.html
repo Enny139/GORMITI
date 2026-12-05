@@ -1795,6 +1795,7 @@ button,input{font:inherit}button{cursor:pointer}.app-shell{min-height:100svh}
 
   function renderSeriesSpecialCard(item){
     const checked=specialOwned(item);
+    const ownArt = Boolean(customArtwork[item.artId]);
     return `<article class="g-card edition-card ${checked?'complete-gold':''}">
       <img class="g-image" src="${artworkSrc(item.artId,item.image)}" data-artwork-id="${escapeHTML(item.artId)}" data-artwork-fallback="${escapeHTML(item.image)}" alt="${escapeHTML(item.name)} - ${escapeHTML(item.label)}" loading="lazy" decoding="async" onerror="window.__gormitiImgFallback && window.__gormitiImgFallback(this)">
       <div class="edition-pill">${escapeHTML(item.label)}</div>

@@ -1,4 +1,4 @@
-const CACHE_NAME = 'gormiti-checklist-v46-cartoon-elemental-65';
+const CACHE_NAME = 'gormiti-checklist-v47-apertura-corretta-65';
 const CORE_ASSETS = [
   './',
   './index.html',
