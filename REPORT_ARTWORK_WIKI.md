@@ -1,7 +1,9 @@
-# Report artwork Gormiti Wiki Italia
+# Stato immagini — Gormiti Checklist v46
 
-**Stato iniziale: 0 artwork scaricati su 252 schede.**
+**65 immagini locali integrate nelle schede:** 30 Cartoon + 35 Elemental Fusion.
 
-Il sito sorgente è stato consultato come fonte per le pagine e il catalogo, ma l'accesso ai file originali è risultato non disponibile dall'ambiente di preparazione. Questo non è un rapporto di download completato.
+Le immagini sono state fornite dall'utente in formato WebP e abbinate in base a serie e nome personaggio. Tutti i 65 file sono stati controllati per integrità e apertura; **la provenienza effettiva delle singole immagini e i diritti di ripubblicazione non sono stati verificati**.
 
-Per avviare la raccolta automatica, consulta `LEGGIMI-V43.md`. La procedura registra qui gli eventuali risultati verificati, gli artwork non trovati e gli errori.
+Per dettagli: `MAPPA_IMMAGINI_V46.csv` e `artwork-manifest.json`.
+
+Le immagini delle altre serie mantengono le anteprime precedenti.
