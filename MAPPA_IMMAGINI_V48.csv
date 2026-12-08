@@ -1,0 +1,633 @@
+series_id,character_id,name,status,source_filename
+prima-serie,prima-serie-popolo-della-terra-01,Gheos il Signore della Potenza,OK,Gheos_I.webp
+prima-serie,prima-serie-popolo-della-terra-02,Trematerra,OK,Trematerra_I.webp
+prima-serie,prima-serie-popolo-della-terra-03,Schienacciaio,OK,Schienacciaio_I.webp
+prima-serie,prima-serie-popolo-della-terra-04,Furia Cieca,OK,Furia_Cieca_I.webp
+prima-serie,prima-serie-popolo-della-terra-05,Gravitus il Forte,OK,Gravitus_I.webp
+prima-serie,prima-serie-popolo-della-terra-06,Talps lo Scavabuche,OK,Talps_I.webp
+prima-serie,prima-serie-popolo-della-terra-07,Lo Scovanascondigli,OK,Scovanascondigli_I.webp
+prima-serie,prima-serie-popolo-della-foresta-01,Tasarau il Signore della Foresta,OK,Tasarau_I.webp
+prima-serie,prima-serie-popolo-della-foresta-02,Mimeticus il Veloce,OK,Mimeticus_I.webp
+prima-serie,prima-serie-popolo-della-foresta-03,Il Saggio Distruttore,OK,Saggio_Distruttore_I.webp
+prima-serie,prima-serie-popolo-della-foresta-04,Florus l'Avvelenatore,OK,Florus_I.webp
+prima-serie,prima-serie-popolo-della-foresta-05,Frusta Letale,OK,Frusta_Letale_I.webp
+prima-serie,prima-serie-popolo-della-foresta-06,Strapparami il Furioso,OK,Strapparami_I.webp
+prima-serie,prima-serie-popolo-della-foresta-07,Il Picchiatore,OK,Picchiatore_I.webp
+prima-serie,prima-serie-popolo-del-mare-01,Poivrons il Signore del Mare,OK,Poivrons_I.webp
+prima-serie,prima-serie-popolo-del-mare-02,Medusantica,OK,Medusantica_I.webp
+prima-serie,prima-serie-popolo-del-mare-03,Martello il Predatore,OK,Martello_I.webp
+prima-serie,prima-serie-popolo-del-mare-04,Mantra l'Implacabile,OK,Mantra_I.webp
+prima-serie,prima-serie-popolo-del-mare-05,Tenaglia il Terribile,OK,Tenaglia_I.webp
+prima-serie,prima-serie-popolo-del-mare-06,Grankios il Vendicatore,OK,Grankios_I.webp
+prima-serie,prima-serie-popolo-del-mare-07,Delos il Conte dei Mari,OK,Delos_I.webp
+prima-serie,prima-serie-popolo-dellaria-01,Noctis il Signore dei Cieli,OK,Noctis_I.webp
+prima-serie,prima-serie-popolo-dellaria-02,La Magica Vedetta,OK,Magica_Vedetta_I.webp
+prima-serie,prima-serie-popolo-dellaria-03,Pungolo lo Sfuggente,OK,Pungolo_I.webp
+prima-serie,prima-serie-popolo-dellaria-04,Aquila Solitaria,OK,Aquila_Solitaria_I.webp
+prima-serie,prima-serie-popolo-dellaria-05,Il Severo Guardiano,OK,Severo_Guardiano_I.webp
+prima-serie,prima-serie-popolo-dellaria-06,Alos l'Ipnotizzatore,OK,Alos_I.webp
+prima-serie,prima-serie-popolo-dellaria-07,Becco d'Acciaio,OK,Becco_d%27Acciaio_I.webp
+prima-serie,prima-serie-popolo-del-magma-01,Magmion il Signore del Male,OK,Magmion_I.webp
+prima-serie,prima-serie-popolo-del-magma-02,Electricon,OK,Electricon_I.webp
+prima-serie,prima-serie-popolo-del-magma-03,Lo Strappapensieri,OK,Strappapensieri_I.webp
+prima-serie,prima-serie-popolo-del-magma-04,Maglio Infuocato,OK,Maglio_Infuocato_I.webp
+prima-serie,prima-serie-popolo-del-magma-05,Insecticus,OK,Insecticus_I.webp
+prima-serie,prima-serie-popolo-del-magma-06,Aracno il Crudele,OK,Aracno_I.webp
+prima-serie,prima-serie-popolo-del-magma-07,Il Guardiano Urlante,OK,Guardiano_Urlante_I.webp
+prima-serie,prima-serie-popolo-della-lava-01,Lavion il Signore del Terrore,OK,Lavion_I-M.webp
+prima-serie,prima-serie-popolo-della-lava-02,L'Anonimo Multiforme,OK,Anonimo_Multiforme_I-M.webp
+prima-serie,prima-serie-popolo-della-lava-03,Il Mastodontico,OK,Mastodontico_I-M.webp
+prima-serie,prima-serie-popolo-della-lava-04,Sparafuoco,OK,Sparafuoco_I-M.webp
+prima-serie,prima-serie-popolo-della-lava-05,Malvagius il Terribile,OK,Malvagius_I-M.webp
+prima-serie,prima-serie-popolo-della-lava-06,Lavor il Potente,OK,Lavor_I-M.webp
+prima-serie,prima-serie-popolo-della-lava-07,L'Angelo Infuocato,OK,Angelo_Infuocato_I-M.webp
+seconda-serie,seconda-serie-popolo-della-terra-01,Kolossus il Signore della Terra,OK,Kolossus_II.webp
+seconda-serie,seconda-serie-popolo-della-terra-02,Dedalo il Sotterraneo,OK,Dedalo_II.webp
+seconda-serie,seconda-serie-popolo-della-terra-03,Rocciatauro,OK,Rocciatauro_II.webp
+seconda-serie,seconda-serie-popolo-della-terra-04,Diamantes l'Antico Soldato,OK,Diamantes_II.webp
+seconda-serie,seconda-serie-popolo-della-terra-05,Stalattite l'Imprevedibile,OK,Stalattite_II.webp
+seconda-serie,seconda-serie-popolo-della-terra-06,Lanciamassi,OK,Lanciamassi_II.webp
+seconda-serie,seconda-serie-popolo-della-terra-07,Mangiaterra,OK,Mangiaterra_II.webp
+seconda-serie,seconda-serie-popolo-della-foresta-01,Barbataus il Signore della Foresta,OK,Barbataus_II.webp
+seconda-serie,seconda-serie-popolo-della-foresta-02,Sentinella Antica,OK,Sentinella_Antica_II.webp
+seconda-serie,seconda-serie-popolo-della-foresta-03,Troncannone,OK,Troncannone_II.webp
+seconda-serie,seconda-serie-popolo-della-foresta-04,Supplizio il Torturatore,OK,Supplizio_II.webp
+seconda-serie,seconda-serie-popolo-della-foresta-05,Sporius il Terribile,OK,Sporius_II.webp
+seconda-serie,seconda-serie-popolo-della-foresta-06,Sferst il Divoratore,OK,Sferst_II.webp
+seconda-serie,seconda-serie-popolo-della-foresta-07,Immobile Paziente,OK,Immobile_Paziente_II.webp
+seconda-serie,seconda-serie-popolo-del-mare-01,Carrapax il Signore del Mare,OK,Carrapax_II.webp
+seconda-serie,seconda-serie-popolo-del-mare-02,Helico il Guardingo,OK,Helico_II.webp
+seconda-serie,seconda-serie-popolo-del-mare-03,Murena la Stritolatrice,OK,Murena_II.webp
+seconda-serie,seconda-serie-popolo-del-mare-04,Cavarex il Sergente dei Mari,OK,Cavarex_II.webp
+seconda-serie,seconda-serie-popolo-del-mare-05,Multiplop l'Accerchiatore,OK,Multiplop_II.webp
+seconda-serie,seconda-serie-popolo-del-mare-06,Ipnorana la Beffarda,OK,Ipnorana_II.webp
+seconda-serie,seconda-serie-popolo-del-mare-07,Tartantica la Veggente,OK,Tartantica_II.webp
+seconda-serie,seconda-serie-popolo-dellaria-01,Elios il Signore dell'Aria,OK,Elios_II.webp
+seconda-serie,seconda-serie-popolo-dellaria-02,Magicorvo,OK,Magicorvo_II.webp
+seconda-serie,seconda-serie-popolo-dellaria-03,Dragon il Letale,OK,Dragon_%28II%29_II.webp
+seconda-serie,seconda-serie-popolo-dellaria-04,Mangiamente il Mistico,OK,Mangiamente_II.webp
+seconda-serie,seconda-serie-popolo-dellaria-05,Oscuro Sanguinolento,OK,Oscuro_Sanguinolento_II.webp
+seconda-serie,seconda-serie-popolo-dellaria-06,Falcosilente il Conte dei Cieli,OK,Falcosilente_II.webp
+seconda-serie,seconda-serie-popolo-dellaria-07,Vorticus il Tormentatore,OK,Vorticus_II.webp
+seconda-serie,seconda-serie-popolo-del-vulcano-01,Orrore Profondo il Signore del Vulcano,OK,Orrore_Profondo_II.webp
+seconda-serie,seconda-serie-popolo-del-vulcano-02,Incubo di Fuoco,OK,Incubo_di_Fuoco_II.webp
+seconda-serie,seconda-serie-popolo-del-vulcano-03,Il Misterioso Cavaliere,OK,Misterioso_Cavaliere_II.webp
+seconda-serie,seconda-serie-popolo-del-vulcano-04,Geyser l'Iroso,OK,Geyser_II.webp
+seconda-serie,seconda-serie-popolo-del-vulcano-05,Lamacciaio il Tagliagole,OK,Lamacciaio_II.webp
+seconda-serie,seconda-serie-popolo-del-vulcano-06,L'Incandescente Fantasma,OK,Incandescente_Fantasma_II.webp
+seconda-serie,seconda-serie-popolo-del-vulcano-07,Bombos Potenza di Fuoco,OK,Bombos_II.webp
+mystica,mystica-popolo-della-terra-01,Gheos il Signore della Terra,OK,Gheos_M.webp
+mystica,mystica-popolo-della-terra-02,Trematerra,OK,Trematerra_M.webp
+mystica,mystica-popolo-della-terra-03,Schienacciaio,OK,Schienacciaio_M.webp
+mystica,mystica-popolo-della-terra-04,Furia Cieca,OK,Furia_Cieca_M.webp
+mystica,mystica-popolo-della-terra-05,Gravitus il Forte,OK,Gravitus_M.webp
+mystica,mystica-popolo-della-terra-06,Talps lo Scavabuche,OK,Talps_M.webp
+mystica,mystica-popolo-della-terra-07,Scovanascondigli,OK,Scovanascondigli_M.webp
+mystica,mystica-popolo-della-foresta-01,Tasarau il Signore della Foresta,OK,Tasarau_M.webp
+mystica,mystica-popolo-della-foresta-02,Mimeticus il Veloce,OK,Mimeticus_M.webp
+mystica,mystica-popolo-della-foresta-03,Saggio Distruttore,OK,Saggio_Distruttore_M.webp
+mystica,mystica-popolo-della-foresta-04,Florus l'Avvelenatore,OK,Florus_M.webp
+mystica,mystica-popolo-della-foresta-05,Frusta Letale,OK,Frusta_Letale_M.webp
+mystica,mystica-popolo-della-foresta-06,Strapparami il Furioso,OK,Strapparami_M.webp
+mystica,mystica-popolo-della-foresta-07,Picchiatore,OK,Picchiatore_M.webp
+mystica,mystica-popolo-del-mare-01,Poivrons il Signore del Mare,OK,Poivrons_M.webp
+mystica,mystica-popolo-del-mare-02,Medusantica,OK,Medusantica_M.webp
+mystica,mystica-popolo-del-mare-03,Martello il Predatore,OK,Martello_M.webp
+mystica,mystica-popolo-del-mare-04,Mantra l'Implacabile,OK,Mantra_M.webp
+mystica,mystica-popolo-del-mare-05,Tenaglia il Terribile,OK,Tenaglia_M.webp
+mystica,mystica-popolo-del-mare-06,Grankios il Vendicatore,OK,Grankios_M.webp
+mystica,mystica-popolo-del-mare-07,Delos il Conte dei Mari,OK,Delos_M.webp
+mystica,mystica-popolo-dellaria-01,Noctis il Signore dell'Aria,OK,Noctis_M.webp
+mystica,mystica-popolo-dellaria-02,Magica Vedetta,OK,Magica_Vedetta_M.webp
+mystica,mystica-popolo-dellaria-03,Pungolo lo Sfuggente,OK,Pungolo_M.webp
+mystica,mystica-popolo-dellaria-04,Aquila Solitaria,OK,Aquila_Solitaria_M.webp
+mystica,mystica-popolo-dellaria-05,Severo Guardiano,OK,Severo_Guardiano_M.webp
+mystica,mystica-popolo-dellaria-06,Alos l'Ipnotizzatore,OK,Alos_M.webp
+mystica,mystica-popolo-dellaria-07,Becco d'Acciaio,OK,Becco_d%27Acciaio_M.webp
+mystica,mystica-popolo-del-magma-01,Magmion il Signore del Magma,OK,Magmion_M.webp
+mystica,mystica-popolo-del-magma-02,Electricon,OK,Electricon_M.webp
+mystica,mystica-popolo-del-magma-03,Strappapensieri,OK,Strappapensieri_M.webp
+mystica,mystica-popolo-del-magma-04,Maglio Infuocato,OK,Maglio_Infuocato_M.webp
+mystica,mystica-popolo-del-magma-05,Insecticus,OK,Insecticus_M.webp
+mystica,mystica-popolo-del-magma-06,Aracno il Crudele,OK,Aracno_M.webp
+mystica,mystica-popolo-del-magma-07,Guardiano Urlante,OK,Guardiano_Urlante_M.webp
+mystica,mystica-popolo-della-lava-01,Lavion il Signore della Lava,OK,Lavion_I-M.webp
+mystica,mystica-popolo-della-lava-02,Anonimo Multiforme,OK,Anonimo_Multiforme_I-M.webp
+mystica,mystica-popolo-della-lava-03,Mastodontico,OK,Mastodontico_I-M.webp
+mystica,mystica-popolo-della-lava-04,Sparafuoco,OK,Sparafuoco_I-M.webp
+mystica,mystica-popolo-della-lava-05,Malvagius il Terribile,OK,Malvagius_I-M.webp
+mystica,mystica-popolo-della-lava-06,Lavor il Potente,OK,Lavor_I-M.webp
+mystica,mystica-popolo-della-lava-07,Angelo Infuocato,OK,Angelo_Infuocato_I-M.webp
+atomic,atomic-popolo-della-terra-01,Kolossus il Signore della Terra,OK,Kolossus_A.webp
+atomic,atomic-popolo-della-terra-02,Dedalo il Sotterraneo,OK,Dedalo_A.webp
+atomic,atomic-popolo-della-terra-03,Rocciatauro,OK,Rocciatauro_A.webp
+atomic,atomic-popolo-della-terra-04,Diamantes l'Antico Soldato,OK,Diamantes_A.webp
+atomic,atomic-popolo-della-terra-05,Stalattite l'Imprevedibile,OK,Stalattite_A.webp
+atomic,atomic-popolo-della-terra-06,Lanciamassi,OK,Lanciamassi_A.webp
+atomic,atomic-popolo-della-terra-07,Mangiaterra,OK,Mangiaterra_A.webp
+atomic,atomic-popolo-della-foresta-01,Barbataus il Signore della Foresta,OK,Barbataus_A.webp
+atomic,atomic-popolo-della-foresta-02,Sentinella Antica,OK,Sentinella_Antica_A.webp
+atomic,atomic-popolo-della-foresta-03,Troncannone,OK,Troncannone_A.webp
+atomic,atomic-popolo-della-foresta-04,Supplizio il Torturatore,OK,Supplizio_A.webp
+atomic,atomic-popolo-della-foresta-05,Sporius il Terribile,OK,Sporius_A.webp
+atomic,atomic-popolo-della-foresta-06,Sferst il Divoratore,OK,Sferst_A.webp
+atomic,atomic-popolo-della-foresta-07,Immobile Paziente,OK,Immobile_Paziente_A.webp
+atomic,atomic-popolo-del-mare-01,Carrapax il Signore del Mare,OK,Carrapax_A.webp
+atomic,atomic-popolo-del-mare-02,Helico il Guardingo,OK,Helico_A.webp
+atomic,atomic-popolo-del-mare-03,Murena la Stritolatrice,OK,Murena_A.webp
+atomic,atomic-popolo-del-mare-04,Cavarex il Sergente dei Mari,OK,Cavarex_A.webp
+atomic,atomic-popolo-del-mare-05,Multiplop l'Accerchiatore,OK,Multiplop_A.webp
+atomic,atomic-popolo-del-mare-06,Ipnorana la Beffarda,OK,Ipnorana_A.webp
+atomic,atomic-popolo-del-mare-07,Tartantica la Veggente,OK,Tartantica_A.webp
+atomic,atomic-popolo-dellaria-01,Elios il Signore dell'Aria,OK,Elios_A.webp
+atomic,atomic-popolo-dellaria-02,Magicorvo,OK,Magicorvo_A.webp
+atomic,atomic-popolo-dellaria-03,Dragon il Letale,OK,Dragon_%28II%29_A.webp
+atomic,atomic-popolo-dellaria-04,Mangiamente il Mistico,OK,Mangiamente_A.webp
+atomic,atomic-popolo-dellaria-05,Oscuro Sanguinolento,OK,Oscuro_Sanguinolento_A.webp
+atomic,atomic-popolo-dellaria-06,Falcosilente il Conte dei Cieli,OK,Falcosilente_A.webp
+atomic,atomic-popolo-dellaria-07,Vorticus il Tormentatore,OK,Vorticus_A.webp
+atomic,atomic-popolo-del-vulcano-01,Orrore Profondo il Signore del Vulcano,OK,Orrore_Profondo_A.webp
+atomic,atomic-popolo-del-vulcano-02,Incubo di Fuoco,OK,Incubo_di_Fuoco_A.webp
+atomic,atomic-popolo-del-vulcano-03,Il Misterioso Cavaliere,OK,Misterioso_Cavaliere_A.webp
+atomic,atomic-popolo-del-vulcano-04,Geyser l'Iroso,OK,Geyser_A.webp
+atomic,atomic-popolo-del-vulcano-05,Lamacciaio il Tagliagole,OK,Lamacciaio_A.webp
+atomic,atomic-popolo-del-vulcano-06,L'Incandescente Fantasma,OK,Incandescente_Fantasma_A.webp
+atomic,atomic-popolo-del-vulcano-07,Bombos Potenza di Fuoco,OK,Bombos_A.webp
+terza-serie,terza-serie-popolo-della-terra-01,Antico Thorg il Signore della Terra,OK,Antico_Thorg_III.webp
+terza-serie,terza-serie-popolo-della-terra-02,Rock il Superbo,OK,Rock_III.webp
+terza-serie,terza-serie-popolo-della-terra-03,Tormentoso Sabis,OK,Tormentoso_Sabis_III.webp
+terza-serie,terza-serie-popolo-della-terra-04,Opale Nero il Misterioso,OK,Opale_Nero_III.webp
+terza-serie,terza-serie-popolo-della-terra-05,Irpido Roccioso,OK,Irpido_Roccioso_III.webp
+terza-serie,terza-serie-popolo-della-terra-06,Fossil l'Antico Urlante,OK,Fossil_III.webp
+terza-serie,terza-serie-popolo-della-foresta-01,Grandalbero il Signore della Foresta,OK,Grandalbero_III.webp
+terza-serie,terza-serie-popolo-della-foresta-02,Battiquercia l'Irascibile,OK,Battiquercia_III.webp
+terza-serie,terza-serie-popolo-della-foresta-03,Paludis il Crudele,OK,Paludis_III.webp
+terza-serie,terza-serie-popolo-della-foresta-04,Muschiantico,OK,Muschiantico_III.webp
+terza-serie,terza-serie-popolo-della-foresta-05,Ramartiglio,OK,Ramartiglio_III.webp
+terza-serie,terza-serie-popolo-della-foresta-06,Magitronco lo Stregone,OK,Magitronco_III.webp
+terza-serie,terza-serie-popolo-del-mare-01,Nobilmantis il Signore del Mare,OK,Nobilmantis_III.webp
+terza-serie,terza-serie-popolo-del-mare-02,Linguacida lo Stritolatore dei Mari,OK,Linguacida_III.webp
+terza-serie,terza-serie-popolo-del-mare-03,Imprevedibile Silente,OK,Imprevedibile_Silente_III.webp
+terza-serie,terza-serie-popolo-del-mare-04,Narvalion il Testardo,OK,Narvalion_III.webp
+terza-serie,terza-serie-popolo-del-mare-05,Squalis il Martello dei Mari,OK,Squalis_III.webp
+terza-serie,terza-serie-popolo-del-mare-06,Tentaclos l'Immobile Predatore,OK,Tentaclos_III.webp
+terza-serie,terza-serie-popolo-dellaria-01,Devilfenix il Signore dell'Aria,OK,Devilfenix_III.webp
+terza-serie,terza-serie-popolo-dellaria-02,Mistica Falena,OK,Mistica_Falena_III.webp
+terza-serie,terza-serie-popolo-dellaria-03,Beccoduro il Picchiatore,OK,Beccoduro_III.webp
+terza-serie,terza-serie-popolo-dellaria-04,Dragon l'Inceneritore,OK,Dragon_%28III%29_III.webp
+terza-serie,terza-serie-popolo-dellaria-05,Crudelion il Maledetto,OK,Crudelion_III.webp
+terza-serie,terza-serie-popolo-dellaria-06,Magufo lo Stregone,OK,Magufo_III.webp
+terza-serie,terza-serie-popolo-del-vulcano-01,Armageddon il Signore del Vulcano,OK,Armageddon_III.webp
+terza-serie,terza-serie-popolo-del-vulcano-02,Navus il Cinico,OK,Navus_III.webp
+terza-serie,terza-serie-popolo-del-vulcano-03,Skorpios il Malvagio Pungitore,OK,Skorpios_III.webp
+terza-serie,terza-serie-popolo-del-vulcano-04,Forgius Martello di Fuoco,OK,Forgius_III.webp
+terza-serie,terza-serie-popolo-del-vulcano-05,Sentinel il Guardiano Lavico,OK,Sentinel_III.webp
+terza-serie,terza-serie-popolo-del-vulcano-06,Brags il Tristo Mietitore,OK,Brags_III.webp
+terza-serie,terza-serie-popolo-della-luce-01,Sommo Luminescente il Signore della Luce,OK,Sommo_Luminescente_III.webp
+terza-serie,terza-serie-popolo-della-luce-02,Comet Fuoco di Ghiaccio,OK,Comet_III.webp
+terza-serie,terza-serie-popolo-della-luce-03,Accecante Guardiano,OK,Accecante_Guardiano_III.webp
+terza-serie,terza-serie-popolo-della-luce-04,Prismagon il Guerriero della Luce,OK,Prismagon_III.webp
+terza-serie,terza-serie-popolo-della-luce-05,Electricante,OK,Electricante_III.webp
+terza-serie,terza-serie-popolo-della-luce-06,Solaris il Fiammeggiante,OK,Solaris_III.webp
+terza-serie,terza-serie-popolo-delle-tenebre-01,Obscurio il Signore delle Tenebre,OK,Obscurio_III.webp
+terza-serie,terza-serie-popolo-delle-tenebre-02,Lunaris l'Oscuro Stregone,OK,Lunaris_III.webp
+terza-serie,terza-serie-popolo-delle-tenebre-03,Ombrassassina,OK,Ombrassassina_III.webp
+terza-serie,terza-serie-popolo-delle-tenebre-04,Pantanera il Sergente del Terrore,OK,Pantanera_III.webp
+terza-serie,terza-serie-popolo-delle-tenebre-05,Spiritonero il Fantasma dell'Ombra,OK,Spiritonero_III.webp
+terza-serie,terza-serie-popolo-delle-tenebre-06,Buconero l'Inghiottitore,OK,Buconero_III.webp
+mythos,mythos-popolo-della-terra-01,Antico Thorg il Signore della Terra,OK,Antico_Thorg_Mt.webp
+mythos,mythos-popolo-della-terra-02,Rock il Superbo,OK,Rock_Mt.webp
+mythos,mythos-popolo-della-terra-03,Tormentoso Sabis,OK,Tormentoso_Sabis_Mt.webp
+mythos,mythos-popolo-della-terra-04,Opale Nero il Misterioso,OK,Opale_Nero_Mt.webp
+mythos,mythos-popolo-della-terra-05,Irpido Roccioso,OK,Irpido_Roccioso_Mt.webp
+mythos,mythos-popolo-della-terra-06,Fossil l'Antico Urlante,OK,Fossil_Mt.webp
+mythos,mythos-popolo-della-foresta-01,Grandalbero il Signore della Foresta,OK,Grandalbero_Mt.webp
+mythos,mythos-popolo-della-foresta-02,Battiquercia l'Irascibile,OK,Battiquercia_Mt.webp
+mythos,mythos-popolo-della-foresta-03,Paludis il Crudele,OK,Paludis_Mt.webp
+mythos,mythos-popolo-della-foresta-04,Muschiantico,OK,Muschiantico_Mt.webp
+mythos,mythos-popolo-della-foresta-05,Ramartiglio,OK,Ramartiglio_Mt.webp
+mythos,mythos-popolo-della-foresta-06,Magitronco lo Stregone,OK,Magitronco_Mt.webp
+mythos,mythos-popolo-del-mare-01,Nobilmantis il Signore del Mare,OK,Nobilmantis_Mt.webp
+mythos,mythos-popolo-del-mare-02,Linguacida lo Stritolatore dei Mari,OK,Linguacida_Mt.webp
+mythos,mythos-popolo-del-mare-03,Imprevedibile Silente,OK,Imprevedibile_Silente_Mt.webp
+mythos,mythos-popolo-del-mare-04,Narvalion il Testardo,OK,Narvalion_Mt.webp
+mythos,mythos-popolo-del-mare-05,Squalis il Martello dei Mari,OK,Squalis_Mt.webp
+mythos,mythos-popolo-del-mare-06,Tentaclos l'Immobile Predatore,OK,Tentaclos_Mt.webp
+mythos,mythos-popolo-dellaria-01,Devilfenix il Signore dell'Aria,OK,Devilfenix_Mt.webp
+mythos,mythos-popolo-dellaria-02,Mistica Falena,OK,Mistica_Falena_Mt.webp
+mythos,mythos-popolo-dellaria-03,Beccoduro il Picchiatore,OK,Beccoduro_Mt.webp
+mythos,mythos-popolo-dellaria-04,Dragon l'Inceneritore,OK,Dragon_%28III%29_Mt.webp
+mythos,mythos-popolo-dellaria-05,Crudelion il Maledetto,OK,Crudelion_Mt.webp
+mythos,mythos-popolo-dellaria-06,Magufo lo Stregone,OK,Magufo_Mt.webp
+mythos,mythos-popolo-del-vulcano-01,Armageddon il Signore del Vulcano,OK,Armageddon_Mt.webp
+mythos,mythos-popolo-del-vulcano-02,Navus il Cinico,OK,Navus_Mt.webp
+mythos,mythos-popolo-del-vulcano-03,Skorpios il Malvagio Pungitore,OK,Skorpios_Mt.webp
+mythos,mythos-popolo-del-vulcano-04,Forgius Martello di Fuoco,OK,Forgius_Mt.webp
+mythos,mythos-popolo-del-vulcano-05,Sentinel il Guardiano Lavico,OK,Sentinel_Mt.webp
+mythos,mythos-popolo-del-vulcano-06,Brags il Tristo Mietitore,OK,Brags_Mt.webp
+mythos,mythos-popolo-della-luce-01,Sommo Luminescente il Signore della Luce,OK,Sommo_Luminescente_Mt.webp
+mythos,mythos-popolo-della-luce-02,Comet Fuoco di Ghiaccio,OK,Comet_Mt.webp
+mythos,mythos-popolo-della-luce-03,Accecante Guardiano,OK,Accecante_Guardiano_Mt.webp
+mythos,mythos-popolo-della-luce-04,Prismagon il Guerriero della Luce,OK,Prismagon_Mt.webp
+mythos,mythos-popolo-della-luce-05,Electricante,OK,Electricante_Mt.webp
+mythos,mythos-popolo-della-luce-06,Solaris il Fiammeggiante,OK,Solaris_Mt.webp
+mythos,mythos-popolo-delle-tenebre-01,Obscurio il Signore delle Tenebre,OK,Obscurio_Mt.webp
+mythos,mythos-popolo-delle-tenebre-02,Lunaris l'Oscuro Stregone,OK,Lunaris_Mt.webp
+mythos,mythos-popolo-delle-tenebre-03,Ombrassassina,OK,Ombrassassina_Mt.webp
+mythos,mythos-popolo-delle-tenebre-04,Pantanera il Sergente del Terrore,OK,Pantanera_Mt.webp
+mythos,mythos-popolo-delle-tenebre-05,Spiritonero il Fantasma dell'Ombra,OK,Spiritonero_Mt.webp
+mythos,mythos-popolo-delle-tenebre-06,Buconero l'Inghiottitore,OK,Buconero_Mt.webp
+energheia,energheia-popolo-della-terra-01,Gheos il Signore della Terra,OK,Gheos_E.webp
+energheia,energheia-popolo-della-terra-02,Trematerra,OK,Trematerra_E.webp
+energheia,energheia-popolo-della-terra-03,Schienacciaio,OK,Schienacciaio_E.webp
+energheia,energheia-popolo-della-terra-04,Furia Cieca,OK,Furia_Cieca_E.webp
+energheia,energheia-popolo-della-terra-05,Gravitus il Forte,OK,Gravitus_E.webp
+energheia,energheia-popolo-della-terra-06,Talps lo Scavabuche,OK,Talps_E.webp
+energheia,energheia-popolo-della-terra-07,Scovanascondigli,OK,Scovanascondigli_E.webp
+energheia,energheia-popolo-della-foresta-01,Tasarau il Signore della Foresta,OK,Tasarau_E.webp
+energheia,energheia-popolo-della-foresta-02,Mimeticus il Veloce,OK,Mimeticus_E.webp
+energheia,energheia-popolo-della-foresta-03,Saggio Distruttore,OK,Saggio_Distruttore_E.webp
+energheia,energheia-popolo-della-foresta-04,Florus l'Avvelenatore,OK,Florus_E.webp
+energheia,energheia-popolo-della-foresta-05,Frusta Letale,OK,Frusta_Letale_E.webp
+energheia,energheia-popolo-della-foresta-06,Strapparami il Furioso,OK,Strapparami_E.webp
+energheia,energheia-popolo-della-foresta-07,Picchiatore,OK,Picchiatore_E.webp
+energheia,energheia-popolo-del-mare-01,Poivrons il Signore del Mare,OK,Poivrons_E.webp
+energheia,energheia-popolo-del-mare-02,Medusantica,OK,Medusantica_E.webp
+energheia,energheia-popolo-del-mare-03,Martello il Predatore,OK,Martello_E.webp
+energheia,energheia-popolo-del-mare-04,Mantra l'Implacabile,OK,Mantra_E.webp
+energheia,energheia-popolo-del-mare-05,Tenaglia il Terribile,OK,Tenaglia_E.webp
+energheia,energheia-popolo-del-mare-06,Grankios il Vendicatore,OK,Grankios_E.webp
+energheia,energheia-popolo-del-mare-07,Delos il Conte dei Mari,OK,Delos_E.webp
+energheia,energheia-popolo-dellaria-01,Noctis il Signore dell'Aria,OK,Noctis_E.webp
+energheia,energheia-popolo-dellaria-02,Magica Vedetta,OK,Magica_Vedetta_E.webp
+energheia,energheia-popolo-dellaria-03,Pungolo lo Sfuggente,OK,Pungolo_E.webp
+energheia,energheia-popolo-dellaria-04,Aquila Solitaria,OK,Aquila_Solitaria_E.webp
+energheia,energheia-popolo-dellaria-05,Severo Guardiano,OK,Severo_Guardiano_E.webp
+energheia,energheia-popolo-dellaria-06,Alos l'Ipnotizzatore,OK,Alos_E.webp
+energheia,energheia-popolo-dellaria-07,Becco d'Acciaio,OK,Becco_d%27Acciaio_E.webp
+energheia,energheia-popolo-del-magma-01,Magmion il Signore del Magma,OK,Magmion_E.webp
+energheia,energheia-popolo-del-magma-02,Electricon,OK,Electricon_E.webp
+energheia,energheia-popolo-del-magma-03,Strappapensieri,OK,Strappapensieri_E.webp
+energheia,energheia-popolo-del-magma-04,Maglio Infuocato,OK,Maglio_Infuocato_E.webp
+energheia,energheia-popolo-del-magma-05,Insecticus,OK,Insecticus_E.webp
+energheia,energheia-popolo-del-magma-06,Aracno il Crudele,OK,Aracno_E.webp
+energheia,energheia-popolo-del-magma-07,Guardiano Urlante,OK,Guardiano_Urlante_E.webp
+energheia,energheia-popolo-della-lava-01,Lavion il Signore della Lava,OK,Lavion_E.webp
+energheia,energheia-popolo-della-lava-02,Anonimo Multiforme,OK,Anonimo_Multiforme_E.webp
+energheia,energheia-popolo-della-lava-03,Mastodontico,OK,Mastodontico_E.webp
+energheia,energheia-popolo-della-lava-04,Sparafuoco,OK,Sparafuoco_E.webp
+energheia,energheia-popolo-della-lava-05,Malvagius il Terribile,OK,Malvagius_E.webp
+energheia,energheia-popolo-della-lava-06,Lavor il Potente,OK,Lavor_E.webp
+energheia,energheia-popolo-della-lava-07,Angelo Infuocato,OK,Angelo_Infuocato_E.webp
+final-evolution,final-evolution-popolo-del-diamante-01,Antico Thorg il Signore del Diamante,OK,Antico_Thorg_FE.webp
+final-evolution,final-evolution-popolo-del-diamante-02,Rock il Superbo,OK,Rock_FE.webp
+final-evolution,final-evolution-popolo-del-diamante-03,Tormentoso Sabis,OK,Tormentoso_Sabis_FE.webp
+final-evolution,final-evolution-popolo-del-diamante-04,Opale Nero il Misterioso,OK,Opale_Nero_FE.webp
+final-evolution,final-evolution-popolo-del-diamante-05,Irpido Roccioso,OK,Irpido_Roccioso_FE.webp
+final-evolution,final-evolution-popolo-del-diamante-06,Fossil l'Antico Urlante,OK,Fossil_FE.webp
+final-evolution,final-evolution-popolo-della-foresta-infuocata-01,Grandalbero il Signore della Foresta Infuocata,OK,Grandalbero_FE.webp
+final-evolution,final-evolution-popolo-della-foresta-infuocata-02,Battiquercia l'Irascibile,OK,Battiquercia_FE.webp
+final-evolution,final-evolution-popolo-della-foresta-infuocata-03,Paludis il Crudele,OK,Paludis_FE.webp
+final-evolution,final-evolution-popolo-della-foresta-infuocata-04,Muschiantico,OK,Muschiantico_FE.webp
+final-evolution,final-evolution-popolo-della-foresta-infuocata-05,Ramartiglio,OK,Ramartiglio_FE.webp
+final-evolution,final-evolution-popolo-della-foresta-infuocata-06,Magitronco lo Stregone,OK,Magitronco_FE.webp
+final-evolution,final-evolution-popolo-del-ghiaccio-01,Nobilmantis il Signore del Ghiaccio,OK,Nobilmantis_FE.webp
+final-evolution,final-evolution-popolo-del-ghiaccio-02,Linguacida lo Stritolatore dei Mari,OK,Linguacida_FE.webp
+final-evolution,final-evolution-popolo-del-ghiaccio-03,Imprevedibile Silente,OK,Imprevedibile_Silente_FE.webp
+final-evolution,final-evolution-popolo-del-ghiaccio-04,Narvalion il Testardo,OK,Narvalion_FE.webp
+final-evolution,final-evolution-popolo-del-ghiaccio-05,Squalis il Martello dei Mari,OK,Squalis_FE.webp
+final-evolution,final-evolution-popolo-del-ghiaccio-06,Tentaclos l'Immobile Predatore,OK,Tentaclos_FE.webp
+final-evolution,final-evolution-popolo-dei-fossili-01,Devilfenix il Signore dei Fossili,OK,Devilfenix_FE.webp
+final-evolution,final-evolution-popolo-dei-fossili-02,Mistica Falena,OK,Mistica_Falena_FE.webp
+final-evolution,final-evolution-popolo-dei-fossili-03,Beccoduro il Picchiatore,OK,Beccoduro_FE.webp
+final-evolution,final-evolution-popolo-dei-fossili-04,Dragon l'Inceneritore,OK,Dragon_%28III%29_FE.webp
+final-evolution,final-evolution-popolo-dei-fossili-05,Crudelion il Maledetto,OK,Crudelion_FE.webp
+final-evolution,final-evolution-popolo-dei-fossili-06,Magufo lo Stregone,OK,Magufo_FE.webp
+final-evolution,final-evolution-popolo-del-metallo-01,Armageddon il Signore del Metallo,OK,Armageddon_FE.webp
+final-evolution,final-evolution-popolo-del-metallo-02,Navus il Cinico,OK,Navus_FE.webp
+final-evolution,final-evolution-popolo-del-metallo-03,Skorpios il Malvagio Pungitore,OK,Skorpios_FE.webp
+final-evolution,final-evolution-popolo-del-metallo-04,Forgius Martello di Fuoco,OK,Forgius_FE.webp
+final-evolution,final-evolution-popolo-del-metallo-05,Sentinel il Guardiano Lavico,OK,Sentinel_FE.webp
+final-evolution,final-evolution-popolo-del-metallo-06,Brags il Tristo Mietitore,OK,Brags_FE.webp
+final-evolution,final-evolution-popolo-del-sole-01,Sommo Luminescente il Signore del Sole,OK,Sommo_Luminescente_FE.webp
+final-evolution,final-evolution-popolo-del-sole-02,Comet Fuoco di Ghiaccio,OK,Comet_FE.webp
+final-evolution,final-evolution-popolo-del-sole-03,Accecante Guardiano,OK,Accecante_Guardiano_FE.webp
+final-evolution,final-evolution-popolo-del-sole-04,Prismagon il Guerriero della Luce,OK,Prismagon_FE.webp
+final-evolution,final-evolution-popolo-del-sole-05,Electricante,OK,Electricante_FE.webp
+final-evolution,final-evolution-popolo-del-sole-06,Solaris il Fiammeggiante,OK,Solaris_FE.webp
+final-evolution,final-evolution-popolo-della-luna-01,Obscurio il Signore della Luna,OK,Obscurio_FE.webp
+final-evolution,final-evolution-popolo-della-luna-02,Lunaris l'Oscuro Stregone,OK,Lunaris_FE.webp
+final-evolution,final-evolution-popolo-della-luna-03,Ombrassassina,OK,Ombrassassina_FE.webp
+final-evolution,final-evolution-popolo-della-luna-04,Pantanera il Sergente del Terrore,OK,Pantanera_FE.webp
+final-evolution,final-evolution-popolo-della-luna-05,Spiritonero il Fantasma dell'Ombra,OK,Spiritonero_FE.webp
+final-evolution,final-evolution-popolo-della-luna-06,Buconero l'Inghiottitore,OK,Buconero_FE.webp
+final-evolution,final-evolution-popolo-della-terra-01,Gheos il Signore della Terra,OK,Gheos_FE.webp
+final-evolution,final-evolution-popolo-della-terra-02,Trematerra,OK,Trematerra_FE.webp
+final-evolution,final-evolution-popolo-della-terra-03,Schienacciaio,OK,Schienacciaio_FE.webp
+final-evolution,final-evolution-popolo-della-terra-04,Furia Cieca,OK,Furia_Cieca_FE.webp
+final-evolution,final-evolution-popolo-della-terra-05,Gravitus il Forte,OK,Gravitus_FE.webp
+final-evolution,final-evolution-popolo-della-terra-06,Talps lo Scavabuche,OK,Talps_FE.webp
+final-evolution,final-evolution-popolo-della-terra-07,Scovanascondigli,OK,Scovanascondigli_FE.webp
+final-evolution,final-evolution-popolo-della-foresta-01,Tasarau il Signore della Foresta,OK,Tasarau_FE.webp
+final-evolution,final-evolution-popolo-della-foresta-02,Mimeticus il Veloce,OK,Mimeticus_FE.webp
+final-evolution,final-evolution-popolo-della-foresta-03,Saggio Distruttore,OK,Saggio_Distruttore_FE.webp
+final-evolution,final-evolution-popolo-della-foresta-04,Florus l'Avvelenatore,OK,Florus_FE.webp
+final-evolution,final-evolution-popolo-della-foresta-05,Frusta Letale,OK,Frusta_Letale_FE.webp
+final-evolution,final-evolution-popolo-della-foresta-06,Strapparami il Furioso,OK,Strapparami_FE.webp
+final-evolution,final-evolution-popolo-della-foresta-07,Picchiatore,OK,Picchiatore_FE.webp
+final-evolution,final-evolution-popolo-del-mare-01,Poivrons il Signore del Mare,OK,Squalis_FE.webp
+final-evolution,final-evolution-popolo-del-mare-02,Medusantica,OK,Medusantica_FE.webp
+final-evolution,final-evolution-popolo-del-mare-03,Martello il Predatore,OK,Martello_FE.webp
+final-evolution,final-evolution-popolo-del-mare-04,Mantra l'Implacabile,OK,Mantra_FE.webp
+final-evolution,final-evolution-popolo-del-mare-05,Tenaglia il Terribile,OK,Tenaglia_FE.webp
+final-evolution,final-evolution-popolo-del-mare-06,Grankios il Vendicatore,OK,Grankios_FE.webp
+final-evolution,final-evolution-popolo-del-mare-07,Delos il Conte dei Mari,OK,Delos_FE.webp
+final-evolution,final-evolution-popolo-dellaria-01,Noctis il Signore dell'Aria,OK,Beccoduro_FE.webp
+final-evolution,final-evolution-popolo-dellaria-02,Magica Vedetta,OK,Magica_Vedetta_FE.webp
+final-evolution,final-evolution-popolo-dellaria-03,Pungolo lo Sfuggente,OK,Pungolo_FE.webp
+final-evolution,final-evolution-popolo-dellaria-04,Aquila Solitaria,OK,Aquila_Solitaria_FE.webp
+final-evolution,final-evolution-popolo-dellaria-05,Severo Guardiano,OK,Severo_Guardiano_FE.webp
+final-evolution,final-evolution-popolo-dellaria-06,Alos l'Ipnotizzatore,OK,Alos_FE.webp
+final-evolution,final-evolution-popolo-dellaria-07,Becco d'Acciaio,OK,Becco_d%27Acciaio_FE.webp
+final-evolution,final-evolution-popolo-del-magma-01,Magmion il Signore del Magma,OK,Magmion_FE.webp
+final-evolution,final-evolution-popolo-del-magma-02,Electricon,OK,Electricon_FE.webp
+final-evolution,final-evolution-popolo-del-magma-03,Strappapensieri,OK,Strappapensieri_FE.webp
+final-evolution,final-evolution-popolo-del-magma-04,Maglio Infuocato,OK,Maglio_Infuocato_FE.webp
+final-evolution,final-evolution-popolo-del-magma-05,Insecticus,OK,Insecticus_FE.webp
+final-evolution,final-evolution-popolo-del-magma-06,Aracno il Crudele,OK,Aracno_FE.webp
+final-evolution,final-evolution-popolo-del-magma-07,Guardiano Urlante,OK,Guardiano_Urlante_FE.webp
+final-evolution,final-evolution-popolo-della-lava-01,Lavion il Signore della Lava,OK,Lavion_FE.webp
+final-evolution,final-evolution-popolo-della-lava-02,Anonimo Multiforme,OK,Anonimo_Multiforme_FE.webp
+final-evolution,final-evolution-popolo-della-lava-03,Mastodontico,OK,Mastodontico_FE.webp
+final-evolution,final-evolution-popolo-della-lava-04,Sparafuoco,OK,Sparafuoco_FE.webp
+final-evolution,final-evolution-popolo-della-lava-05,Malvagius il Terribile,OK,Malvagius_FE.webp
+final-evolution,final-evolution-popolo-della-lava-06,Lavor il Potente,OK,Lavor_FE.webp
+final-evolution,final-evolution-popolo-della-lava-07,Angelo Infuocato,OK,Angelo_Infuocato_FE.webp
+cartoon,cartoon-popolo-della-terra-01,Signore della Terra,OK,Nick_RSN.webp
+cartoon,cartoon-popolo-della-terra-02,Trematerra,OK,Trematerra_RSN.webp
+cartoon,cartoon-popolo-della-terra-03,Schienacciaio,OK,Schienacciaio_RSN.webp
+cartoon,cartoon-popolo-della-terra-04,Rocciatauro,OK,Rocciatauro_RSN.webp
+cartoon,cartoon-popolo-della-terra-05,Lanciamassi,OK,Lanciamassi_RSN.webp
+cartoon,cartoon-popolo-della-foresta-01,Signore della Foresta,OK,Lucas_RSN.webp
+cartoon,cartoon-popolo-della-foresta-02,Mimeticus il Veloce,OK,Mimeticus_RSN.webp
+cartoon,cartoon-popolo-della-foresta-03,Frusta Letale,OK,Frusta_Letale_RSN.webp
+cartoon,cartoon-popolo-della-foresta-04,Troncannone,OK,Troncannone_RSN.webp
+cartoon,cartoon-popolo-della-foresta-05,Sporius il Letale,OK,Sporius_RSN.webp
+cartoon,cartoon-popolo-del-mare-01,Signore del Mare,OK,Toby_RSN.webp
+cartoon,cartoon-popolo-del-mare-02,Martello il Predatore,OK,Martello_RSN.webp
+cartoon,cartoon-popolo-del-mare-03,Delos il Conte dei Mari,OK,Delos_RSN.webp
+cartoon,cartoon-popolo-del-mare-04,Cavarex il Sergente dei Mari,OK,Cavarex_RSN.webp
+cartoon,cartoon-popolo-del-mare-05,Tartantica la Veggente,OK,Tartantica_RSN.webp
+cartoon,cartoon-popolo-dell-aria-01,Signore dell'Aria,OK,Jessica_RSN.webp
+cartoon,cartoon-popolo-dell-aria-02,Magica Vedetta,OK,Magica_Vedetta_RSN.webp
+cartoon,cartoon-popolo-dell-aria-03,Aquila Solitaria,OK,Aquila_Solitaria_RSN.webp
+cartoon,cartoon-popolo-dell-aria-04,Dragon il Letale,OK,Dragon_%28II%29_RSN.webp
+cartoon,cartoon-popolo-dell-aria-05,Falcosilente il Conte dei Cieli,OK,Falcosilente_RSN.webp
+cartoon,cartoon-popolo-del-vulcano-01,Magmion il Signore del Vulcano,OK,Magmion_RSN.webp
+cartoon,cartoon-popolo-del-vulcano-02,Lavion il Signore del Vulcano,OK,Lavion_RSN.webp
+cartoon,cartoon-popolo-del-vulcano-03,Orrore Profondo il Signore del Vulcano,OK,Orrore_Profondo_RSN.webp
+cartoon,cartoon-popolo-del-vulcano-04,Maglio Infuocato,OK,Maglio_Infuocato_RSN.webp
+cartoon,cartoon-popolo-del-vulcano-05,Aracno il Crudele,OK,Aracno_RSN.webp
+cartoon,cartoon-popolo-del-vulcano-06,Guardiano Urlante,OK,Guardiano_Urlante_RSN.webp
+cartoon,cartoon-popolo-del-vulcano-07,Sparafuoco,OK,Sparafuoco_RSN.webp
+cartoon,cartoon-popolo-del-vulcano-08,Lavor il Potente,OK,Lavor_RSN.webp
+cartoon,cartoon-popolo-del-vulcano-09,Angelo Infuocato,OK,Angelo_Infuocato_RSN.webp
+cartoon,cartoon-popolo-del-vulcano-10,Bombos Potenza di Fuoco,OK,Bombos_RSN.webp
+elemental-fusion,elemental-fusion-popolo-della-terra-01,Signore della Terra,OK,Nick_EF.webp
+elemental-fusion,elemental-fusion-popolo-della-terra-02,Instancabile Demolitore,OK,Instancabile_Demolitore_EF.webp
+elemental-fusion,elemental-fusion-popolo-della-terra-03,Marmacciaio il Guardiano Roccioso,OK,Marmacciaio_EF.webp
+elemental-fusion,elemental-fusion-popolo-della-terra-04,Rocciaronte il Devastatore,OK,Rocciaronte_EF.webp
+elemental-fusion,elemental-fusion-popolo-della-terra-05,Granitesta l'Inarrestabile,OK,Granitesta_EF.webp
+elemental-fusion,elemental-fusion-popolo-della-terra-06,Mutevole Sandis,OK,Mutevole_Sandis_EF.webp
+elemental-fusion,elemental-fusion-popolo-della-terra-07,Terremots il Silente,OK,Terremots_EF.webp
+elemental-fusion,elemental-fusion-popolo-della-foresta-01,Signore della Foresta,OK,Lucas_EF.webp
+elemental-fusion,elemental-fusion-popolo-della-foresta-02,Bu-Bamboo l'Urlante Solitario,OK,Bu-Bamboo_EF.webp
+elemental-fusion,elemental-fusion-popolo-della-foresta-03,Marcifoglia l'Inesorabile,OK,Marcifoglia_EF.webp
+elemental-fusion,elemental-fusion-popolo-della-foresta-04,Mazzaboscide il Mazzolatore,OK,Mazzaboscide_EF.webp
+elemental-fusion,elemental-fusion-popolo-della-foresta-05,Artefatto,OK,Artefatto_EF.webp
+elemental-fusion,elemental-fusion-popolo-della-foresta-06,Pignavex il Velenoso,OK,Pignavex_EF.webp
+elemental-fusion,elemental-fusion-popolo-della-foresta-07,Barbamaglio il Possente,OK,Barbamaglio_EF.webp
+elemental-fusion,elemental-fusion-popolo-del-mare-01,Signore del Mare,OK,Toby_EF.webp
+elemental-fusion,elemental-fusion-popolo-del-mare-02,Likasau lo Stritolatore,OK,Likasau_EF.webp
+elemental-fusion,elemental-fusion-popolo-del-mare-03,Astix l'Astioso,OK,Astix_EF.webp
+elemental-fusion,elemental-fusion-popolo-del-mare-04,Lerrix l'Antico Lottatore,OK,Lerrix_EF.webp
+elemental-fusion,elemental-fusion-popolo-del-mare-05,Liuk il Tartascudo,OK,Liuk_EF.webp
+elemental-fusion,elemental-fusion-popolo-del-mare-06,Mollusco il Visionario,OK,Mollusco_EF.webp
+elemental-fusion,elemental-fusion-popolo-del-mare-07,Corallor la Barriera Corallina,OK,Corallor_EF.webp
+elemental-fusion,elemental-fusion-popolo-dell-aria-01,Signore dell'Aria,OK,Jessica_EF.webp
+elemental-fusion,elemental-fusion-popolo-dell-aria-02,Antico Grifon la Leggenda dei Cieli,OK,Antico_Grifon_EF.webp
+elemental-fusion,elemental-fusion-popolo-dell-aria-03,Abis Ali d'Acciaio,OK,Abis_EF.webp
+elemental-fusion,elemental-fusion-popolo-dell-aria-04,Freccialata la Protettrice,OK,Freccialata_EF.webp
+elemental-fusion,elemental-fusion-popolo-dell-aria-05,Oscuro Incantatore,OK,Oscuro_Incantatore_EF.webp
+elemental-fusion,elemental-fusion-popolo-dell-aria-06,Papillus l'Iracondo,OK,Papillus_EF.webp
+elemental-fusion,elemental-fusion-popolo-del-vulcano-01,Magmion il Signore del Vulcano,OK,Magmion_EF.webp
+elemental-fusion,elemental-fusion-popolo-del-vulcano-02,Lavion il Signore del Vulcano,OK,Lavion_EF.webp
+elemental-fusion,elemental-fusion-popolo-del-vulcano-03,Orrore Profondo il Signore del Vulcano,OK,Orrore_Profondo_EF.webp
+elemental-fusion,elemental-fusion-popolo-del-vulcano-04,Uncino Lavico l'Implacabile,OK,Uncino_Lavico_EF.webp
+elemental-fusion,elemental-fusion-popolo-del-vulcano-05,Furia Lavica la Testarda,OK,Furia_Lavica_EF.webp
+elemental-fusion,elemental-fusion-popolo-del-vulcano-06,Magmaserp il Viscido,OK,Magmaserp_EF.webp
+elemental-fusion,elemental-fusion-popolo-del-vulcano-07,Marton il Succhia Anime,OK,Marton_EF.webp
+elemental-fusion,elemental-fusion-popolo-del-vulcano-08,Fiammartiglio il Terribile,OK,Fiammartiglio_EF.webp
+eclissi-suprema,eclissi-suprema-popolo-della-terra-01,Signore della Terra,OK,Nick_EES.webp
+eclissi-suprema,eclissi-suprema-popolo-della-terra-02,Cinghiataurus il Poderoso,OK,Cinghiataurus.webp
+eclissi-suprema,eclissi-suprema-popolo-della-terra-03,Diamantes,OK,Diamantes_ES.webp
+eclissi-suprema,eclissi-suprema-popolo-della-terra-04,Franaroccia,OK,Franaroccia_ES.webp
+eclissi-suprema,eclissi-suprema-popolo-della-terra-05,Meteorix il Caduto,OK,Meteorix_ES.webp
+eclissi-suprema,eclissi-suprema-popolo-della-terra-06,Pachidermion lo Stolto,OK,Pachidermion.webp
+eclissi-suprema,eclissi-suprema-popolo-della-foresta-01,Signore della Foresta,OK,Lucas_EES.webp
+eclissi-suprema,eclissi-suprema-popolo-della-foresta-02,Cornolmo l'Inarrestabile,OK,Cornolmo.webp
+eclissi-suprema,eclissi-suprema-popolo-della-foresta-03,Faunante l'Arciere Silente,OK,Faunante_ES.webp
+eclissi-suprema,eclissi-suprema-popolo-della-foresta-04,Mandragoliere il Magicante,OK,Mandragoliere_ES.webp
+eclissi-suprema,eclissi-suprema-popolo-della-foresta-05,Mimante il Camaleontico,OK,Mimante.webp
+eclissi-suprema,eclissi-suprema-popolo-della-foresta-06,Querciannone,OK,Querciannone.webp
+eclissi-suprema,eclissi-suprema-popolo-del-mare-01,Signore del Mare,OK,Toby_EES.webp
+eclissi-suprema,eclissi-suprema-popolo-del-mare-02,Gorgous il Crea Gorghi,OK,Gorgous_ES.webp
+eclissi-suprema,eclissi-suprema-popolo-del-mare-03,Ipnopotamo il Veggente,OK,Ipnopotamo_ES.webp
+eclissi-suprema,eclissi-suprema-popolo-del-mare-04,Rospalude la Forzuta,OK,Rospalude_ES.webp
+eclissi-suprema,eclissi-suprema-popolo-del-mare-05,Sonorca la Martellatrice,OK,Sonorca_ES.webp
+eclissi-suprema,eclissi-suprema-popolo-del-mare-06,Stellante lo Spietato,OK,Stellante_ES.webp
+eclissi-suprema,eclissi-suprema-popolo-dell-aria-01,Signore dell'Aria,OK,Jessica_EES.webp
+eclissi-suprema,eclissi-suprema-popolo-dell-aria-02,Bertz il Consigliere dei Cieli,OK,Bertz_ES.webp
+eclissi-suprema,eclissi-suprema-popolo-dell-aria-03,Morsicor lo Stritolatore,OK,Morsicor_ES.webp
+eclissi-suprema,eclissi-suprema-popolo-dell-aria-04,Picchiavex il Trivellante,OK,Picchiavex_ES.webp
+eclissi-suprema,eclissi-suprema-popolo-dell-aria-05,Rondor lo Scudo Alato,OK,Rondor_ES.webp
+eclissi-suprema,eclissi-suprema-popolo-dell-aria-06,Sirgius il Beccante,OK,Sirgius_ES.webp
+eclissi-suprema,eclissi-suprema-popolo-del-vulcano-01,Magmion il Signore del Vulcano,OK,Magmion_EES.webp
+eclissi-suprema,eclissi-suprema-popolo-del-vulcano-02,Armageddon il Signore del Vulcano,OK,Armageddon_EES.webp
+eclissi-suprema,eclissi-suprema-popolo-del-vulcano-03,Ciclops,OK,Ciclops_ES.webp
+eclissi-suprema,eclissi-suprema-popolo-del-vulcano-04,Moloch il Lentauro,OK,Moloch_ES.webp
+eclissi-suprema,eclissi-suprema-popolo-del-vulcano-05,Urlo Cieco l'Assordante,OK,Urlo_Cieco_ES.webp
+eclissi-suprema,eclissi-suprema-popolo-del-vulcano-06,Xiron,OK,Xiron_ES.webp
+eclissi-suprema,eclissi-suprema-popolo-della-luce-01,Sommo Luminescente il Signore della Luce,OK,Sommo_Luminescente_EES.webp
+eclissi-suprema,eclissi-suprema-popolo-della-luce-02,Plasmarei Tenaglie di Luce,OK,Plasmarei_ES.webp
+eclissi-suprema,eclissi-suprema-popolo-della-luce-03,Luxor Scudo Solare,OK,Luxor_ES.webp
+eclissi-suprema,eclissi-suprema-popolo-delle-tenebre-01,Obscurio il Signore delle Tenebre,OK,Obscurio_EES.webp
+eclissi-suprema,eclissi-suprema-popolo-delle-tenebre-02,Incubion il Nero Tormento,OK,Incubion_ES.webp
+eclissi-suprema,eclissi-suprema-popolo-delle-tenebre-03,Oneiron il Nero Terrore,OK,Onerion_ES.webp
+titanium,titanium-popolo-della-terra-01,Nick il Signore della Terra,OK,Nick_T.webp
+titanium,titanium-popolo-della-terra-02,Cinghios il Roccioso,OK,Cinghios_T.webp
+titanium,titanium-popolo-della-terra-03,Diamanticon,OK,Diamanticon_T.webp
+titanium,titanium-popolo-della-terra-04,Franius lo Sgretolante,OK,Franius_T.webp
+titanium,titanium-popolo-della-terra-05,Aerolitex il Bolide,OK,Aerolitex_T.webp
+titanium,titanium-popolo-della-terra-06,Mammuth il Pachidermide,OK,Mammuth_T.webp
+titanium,titanium-popolo-della-terra-07,Cefalante il Testapiatta,OK,Cefalante_Arte.webp
+titanium,titanium-popolo-della-foresta-01,Lucas il Signore della Foresta,OK,Lucas_T.webp
+titanium,titanium-popolo-della-foresta-02,Neonolmo il Rigenerato,OK,Neonolmo_T.webp
+titanium,titanium-popolo-della-foresta-03,Faunus l’Arciere Inarrestabile,OK,Faunus_T.webp
+titanium,titanium-popolo-della-foresta-04,Magigoliere,OK,Magigoliere_T.webp
+titanium,titanium-popolo-della-foresta-05,Megamante il Mistico,OK,Megamante_T.webp
+titanium,titanium-popolo-della-foresta-06,Quercus il Cannoniere,OK,Quercus_T.webp
+titanium,titanium-popolo-della-foresta-07,Brancicante,OK,Brancicante_Arte.webp
+titanium,titanium-popolo-del-mare-01,Toby il Signore del Mare,OK,Toby_T.webp
+titanium,titanium-popolo-del-mare-02,Gorgorribile il Profondo,OK,Gorgorribile_T.webp
+titanium,titanium-popolo-del-mare-03,Iperipnopotamo,OK,Iperipnopotamo_T.webp
+titanium,titanium-popolo-del-mare-04,L'Anfibiante,OK,L%27Anfibiante_T.webp
+titanium,titanium-popolo-del-mare-05,Sonorcante l’Incessante,OK,Sonorcante_T.webp
+titanium,titanium-popolo-del-mare-06,Superstellante,OK,Superstellante_T.webp
+titanium,titanium-popolo-del-mare-07,Birostris,OK,Birostris_Arte.webp
+titanium,titanium-popolo-dell-aria-01,Jessica il Signore dell'Aria,OK,Jessica_T.webp
+titanium,titanium-popolo-dell-aria-02,Rebertz l’Esperto,OK,Rebertz_T.webp
+titanium,titanium-popolo-dell-aria-03,Mordiveleno,OK,Mordiveleno_T.webp
+titanium,titanium-popolo-dell-aria-04,Il Picchiatore,OK,Il_Picchiatore_%3F.webp
+titanium,titanium-popolo-dell-aria-05,Velocirondor la Difesa Alata,OK,Velocirondor_T.webp
+titanium,titanium-popolo-dell-aria-06,Strasirgius il Neobeccante,OK,Strasirgius_T.webp
+titanium,titanium-popolo-dell-aria-07,Graculor il Gracchiante,OK,Graculor_artwork.webp
+titanium,titanium-popolo-del-vulcano-01,Magmion il Signore del Vulcano,OK,Magmion_T.webp
+titanium,titanium-popolo-del-vulcano-02,Armageddon il Signore del Vulcano,OK,Armageddon_T.webp
+titanium,titanium-popolo-del-vulcano-03,Monoculante,OK,Monoculante_T.webp
+titanium,titanium-popolo-del-vulcano-04,Megamoloch il Costante,OK,Megamoloch_T.webp
+titanium,titanium-popolo-del-vulcano-05,Gridoscuro il Pieganime,OK,Gridoscuro_T.webp
+titanium,titanium-popolo-del-vulcano-06,Exiron,OK,462.webp
+titanium,titanium-popolo-del-vulcano-07,Gorkon il Famelico,OK,Gorkon_Arte.webp
+titanium,titanium-popolo-della-luce-01,Sommo Luminescente il Signore della Luce,OK,Sommo_Luminescente_T.webp
+titanium,titanium-popolo-della-luce-02,Lamaluce il Tagliente,OK,Lamaluce_T.webp
+titanium,titanium-popolo-della-luce-03,Radius,OK,Radius_T.webp
+titanium,titanium-popolo-della-luce-04,Solardrill,OK,Solardrill_T.webp
+titanium,titanium-popolo-della-luce-05,Illuminator Saetta di Luce,OK,Illuminator_artwork.webp
+titanium,titanium-popolo-delle-tenebre-01,Obscurio il Signore delle Tenebre,OK,Obscurio_T.webp
+titanium,titanium-popolo-delle-tenebre-02,Incubonero il Tormentoso,OK,Incubonero_T.webp
+titanium,titanium-popolo-delle-tenebre-03,Onirikus il Panicoscuro,OK,Onirikus_T.webp
+titanium,titanium-popolo-delle-tenebre-04,Ipnoticon,OK,Ipnoticon_T.webp
+titanium,titanium-popolo-delle-tenebre-05,Sbavion,OK,Sbavion_Arte.webp
+neorganic,neorganic-popolo-della-terra-01,Signore della Terra,OK,Nick_N.webp
+neorganic,neorganic-popolo-della-terra-02,Frantumante il Martello Battente,OK,Frantumante_N.webp
+neorganic,neorganic-popolo-della-terra-03,Vangor lo Scavatore,OK,Vangor_N.webp
+neorganic,neorganic-popolo-della-terra-04,Cavitus il Perforante,OK,Cavitus_N.webp
+neorganic,neorganic-popolo-della-terra-05,Primo Gorbattente della Roccia,OK,Roccia1_N.webp
+neorganic,neorganic-popolo-della-terra-06,Secondo Gorbattente della Roccia,OK,Roccia2_N.webp
+neorganic,neorganic-popolo-della-foresta-01,Signore della Foresta,OK,Lucas_N.webp
+neorganic,neorganic-popolo-della-foresta-02,Ederus il Rampicante,OK,Ederus_N.webp
+neorganic,neorganic-popolo-della-foresta-03,Cortex l'Intagliatore,OK,Cortex_N.webp
+neorganic,neorganic-popolo-della-foresta-04,Artigliante il Laceratore,OK,Artigliante_N.webp
+neorganic,neorganic-popolo-della-foresta-05,Primo Gorbattente delle Foreste,OK,Foreste1_N.webp
+neorganic,neorganic-popolo-della-foresta-06,Secondo Gorbattente delle Foreste,OK,538.webp
+neorganic,neorganic-popolo-del-mare-01,Signore del Mare,OK,Toby_N.webp
+neorganic,neorganic-popolo-del-mare-02,Squidus la Ventosa Marina,OK,Squidus_N.webp
+neorganic,neorganic-popolo-del-mare-03,Lamacquatica il Fendente Marino,OK,Lamacquatica_N.webp
+neorganic,neorganic-popolo-del-mare-04,Balistor il Balenante,OK,Balistor_N.webp
+neorganic,neorganic-popolo-del-mare-05,Primo Gorbattente delle Acque,OK,Acque1_N.webp
+neorganic,neorganic-popolo-del-mare-06,Secondo Gorbattente delle Acque,OK,Acque2_N.webp
+neorganic,neorganic-popolo-dell-aria-01,Signore dell'Aria,OK,Jessica_N.webp
+neorganic,neorganic-popolo-dell-aria-02,Pikaros,OK,Pikaros_N.webp
+neorganic,neorganic-popolo-dell-aria-03,Tidus l'Adunco Beccatore,OK,Tidus_N.webp
+neorganic,neorganic-popolo-dell-aria-04,Vultur il Guardiano dei Venti,OK,Vultur_N.webp
+neorganic,neorganic-popolo-dell-aria-05,Primo Gorbattente dei Venti,OK,Venti1_N.webp
+neorganic,neorganic-popolo-dell-aria-06,Secondo Gorbattente dei Venti,OK,Venti2_N.webp
+neorganic,neorganic-popolo-del-male-01,Magmion il Signore del Vulcano,OK,Magmion_N.webp
+neorganic,neorganic-popolo-del-male-02,Obscurio il Signore delle Tenebre,OK,Obscurio_N.webp
+neorganic,neorganic-popolo-del-male-03,Metalloide il Demolitore,OK,Metalloide_N.webp
+neorganic,neorganic-popolo-del-male-04,Petrolius il Nero Untore,OK,Petrolius_N.webp
+neorganic,neorganic-popolo-del-male-05,Memeltor il Fondianime,OK,Memeltor_N.webp
+neorganic,neorganic-popolo-del-male-06,Fiammelicus,OK,Fiammelicus_N.webp
+neorganic,neorganic-popolo-del-male-07,Nefastor il Tetro Distruttore,OK,Nefastor_N.webp
+neorganic,neorganic-popolo-del-male-08,Primo Gorbattente del Fuoco,OK,Fuoco1_N.webp
+neorganic,neorganic-popolo-del-male-09,Secondo Gorbattente del Fuoco,OK,Fuoco2_N.webp
+neorganic,neorganic-senza-popolo-01,Vecchio Saggio,OK,Vecchio_Saggio_N.webp
+neorganic,neorganic-senza-popolo-02,Magor,OK,Magor_N.webp
+morphogenesis,morphogenesis-popolo-della-terra-01,Tellurio il Signore della Terra,OK,Tellurio.webp
+morphogenesis,morphogenesis-popolo-della-terra-02,Exalion,OK,Exalion_M.webp
+morphogenesis,morphogenesis-popolo-della-terra-03,Kubidal il Rocciacubo,OK,Kubidal_M.webp
+morphogenesis,morphogenesis-popolo-della-terra-04,Marmur il Massiccio,OK,Marmur_M.webp
+morphogenesis,morphogenesis-popolo-della-terra-05,Probox,OK,548.webp
+morphogenesis,morphogenesis-popolo-della-terra-06,Rotex il Laceratore,OK,Rotex_M.webp
+morphogenesis,morphogenesis-popolo-della-terra-07,Thalos il Combattente,OK,546_M.webp
+morphogenesis,morphogenesis-popolo-della-foresta-01,Selvans il Signore della Foresta,OK,Selvans.webp
+morphogenesis,morphogenesis-popolo-della-foresta-02,Brucante l'Irritante,OK,Brucante_M.webp
+morphogenesis,morphogenesis-popolo-della-foresta-03,Flexor il Frustatore,OK,Flexor_M.webp
+morphogenesis,morphogenesis-popolo-della-foresta-04,Konnok il Cocciuto,OK,Konnox_M.webp
+morphogenesis,morphogenesis-popolo-della-foresta-05,Lotus il Guaritore,OK,Lotus_M.webp
+morphogenesis,morphogenesis-popolo-della-foresta-06,Metaleonte,OK,Metaleonte.webp
+morphogenesis,morphogenesis-popolo-della-foresta-07,Quercus il Giudizioso,OK,Quercus_M.webp
+morphogenesis,morphogenesis-popolo-del-mare-01,Eraclion il Signore del Mare,OK,Eraclion.webp
+morphogenesis,morphogenesis-popolo-del-mare-02,Alguus il Mucchio Algoso,OK,Alguus_M.webp
+morphogenesis,morphogenesis-popolo-del-mare-03,Brankius,OK,Brankius_M.webp
+morphogenesis,morphogenesis-popolo-del-mare-04,Hondivagus l'Onda Anomala,OK,Hondivagus_M.webp
+morphogenesis,morphogenesis-popolo-del-mare-05,Liskus,OK,Liskus_M.webp
+morphogenesis,morphogenesis-popolo-del-mare-06,Shogurai,OK,Shogurai_M.webp
+morphogenesis,morphogenesis-popolo-del-mare-07,Viscidus la Lumaca Marina,OK,Viscidus_M.webp
+morphogenesis,morphogenesis-popolo-dell-aria-01,Vega il Signore dell'Aria,OK,Vega.webp
+morphogenesis,morphogenesis-popolo-dell-aria-02,Kravox la Guida dei Cieli,OK,Kravox_M.webp
+morphogenesis,morphogenesis-popolo-dell-aria-03,Mantrix il Cinico Predatore,OK,Mantrix_M.webp
+morphogenesis,morphogenesis-popolo-dell-aria-04,Poison l'Avvelenatore,OK,566.webp
+morphogenesis,morphogenesis-popolo-dell-aria-05,Refolus il Fascio di Venti,OK,Refolus_M.webp
+morphogenesis,morphogenesis-popolo-dell-aria-06,Silkor,OK,Silkor_M.webp
+morphogenesis,morphogenesis-popolo-dell-aria-07,Vilnius,OK,Vilnius_M.webp
+morphogenesis,morphogenesis-popolo-del-male-01,Magmion il Signore del Vulcano,OK,Magmion_Mg.webp
+morphogenesis,morphogenesis-popolo-del-male-02,Obscurio il Signore delle Tenebre,OK,Obscurio_Mg.webp
+morphogenesis,morphogenesis-popolo-del-male-03,Basaltor,OK,Basaltor_M.webp
+morphogenesis,morphogenesis-popolo-del-male-04,Osmanyus l'Inceneritore,OK,Osmanyus_M.webp
+morphogenesis,morphogenesis-popolo-del-male-05,Premogar il Carbone Ardente,OK,Premogar_M.webp
+morphogenesis,morphogenesis-popolo-del-male-06,Porfidius,OK,Prorfidius_M.webp
+morphogenesis,morphogenesis-popolo-del-male-07,Nebulus l'Offuscatore,OK,Nebulus_M.webp
+morphogenesis,morphogenesis-popolo-del-male-08,Tankoil il Testa di Latta,OK,Tankoil_M.webp
+morphogenesis,morphogenesis-popolo-del-male-09,Trappon l'Intubatore,OK,Trappon_M.webp
+luxion,luxion-tribu-della-roccia-01,Bisamonte il Signore della Roccia,OK,Bisamonte.webp
+luxion,luxion-tribu-della-roccia-02,Granellus l'Irritante,OK,Granellus.webp
+luxion,luxion-tribu-della-roccia-03,Marmorius,OK,Marmorius.webp
+luxion,luxion-tribu-della-roccia-04,Rozen il Cristallo del Deserto,OK,Rozen.webp
+luxion,luxion-tribu-della-roccia-05,Stalagto il Guerriero Puntuto,OK,Stalagto.webp
+luxion,luxion-tribu-della-roccia-06,Gorbattente della Roccia,OK,Gorbattente_della_Roccia.webp
+luxion,luxion-tribu-del-bosco-01,Arboricus il Signore del Bosco,OK,Arboricus.webp
+luxion,luxion-tribu-del-bosco-02,Cactus il Grassoplante,OK,Cactus.webp
+luxion,luxion-tribu-del-bosco-03,Forteceppo,OK,Forteceppo.webp
+luxion,luxion-tribu-del-bosco-04,Palmizio il Nocivo,OK,Palmizio.webp
+luxion,luxion-tribu-del-bosco-05,Rovo lo Spinoso,OK,Rovo.webp
+luxion,luxion-tribu-del-bosco-06,Gorbattente del Bosco,OK,Gorbattente_del_Bosco.webp
+luxion,luxion-tribu-dell-acqua-01,Kraken il Signore dell'Acqua,OK,Kraken.webp
+luxion,luxion-tribu-dell-acqua-02,Barrakuda,OK,Barrakuda.webp
+luxion,luxion-tribu-dell-acqua-03,Hippobraccius,OK,Hippobraccius.webp
+luxion,luxion-tribu-dell-acqua-04,Impetus,OK,Impetus.webp
+luxion,luxion-tribu-dell-acqua-05,Mytiles lo Sbriciolatore,OK,Mytiles.webp
+luxion,luxion-tribu-dell-acqua-06,Gorbattente dell'Acqua,OK,Gorbattente_dell%27Acqua.webp
+luxion,luxion-tribu-del-vento-01,Mystral il Signore del Vento,OK,Mystral.webp
+luxion,luxion-tribu-del-vento-02,Aduncus lo Spaccabecco,OK,Aduncus.webp
+luxion,luxion-tribu-del-vento-03,Buferios,OK,Buferios.webp
+luxion,luxion-tribu-del-vento-04,Tornado il Vorticoso,OK,Tornado.webp
+luxion,luxion-tribu-del-vento-05,Saettante,OK,Saettante.webp
+luxion,luxion-tribu-del-vento-06,Gorbattente del Vento,OK,Gorbattente_del_Vento.webp
+luxion,luxion-tribu-del-male-01,Cerbante il Signore del Male,OK,Cerbante.webp
+luxion,luxion-tribu-del-male-02,Oleodoctor,OK,Oleodoctor.webp
+luxion,luxion-tribu-del-male-03,Kompaktator,OK,Kompaktator.webp
+luxion,luxion-tribu-del-male-04,Gazmazk l'Asfissiante,OK,Gazmazk.webp
+luxion,luxion-tribu-del-male-05,Il Plastiforme,OK,Plastiforme.webp
+luxion,luxion-tribu-del-male-06,Cingolo l'Arsenale Vivente,OK,Cingolo.webp
+luxion,luxion-tribu-del-male-07,Electrowatt,OK,Electrowatt.webp
+luxion,luxion-tribu-del-male-08,Gorbattente del Male,OK,Gorbattente_del_Male.webp
+luxion,luxion-senza-popolo-01,Leander,OK,Leander.webp
+luxion,luxion-senza-popolo-02,Drakonius,OK,Drakonius.webp
+legends,legends-popolo-della-terra-01,Lord Gheos,OK (riuso Prima Serie),Gheos_I.webp
+legends,legends-popolo-della-terra-02,Trematerra,OK (riuso Prima Serie),Trematerra_I.webp
+legends,legends-popolo-della-terra-03,Talps lo Scavabuche,OK (riuso Prima Serie),Talps_I.webp
+legends,legends-popolo-della-terra-04,Scovanascondigli,OK (riuso Prima Serie),Scovanascondigli_I.webp
+legends,legends-popolo-della-foresta-01,Lord Tasarau,OK (riuso Prima Serie),Tasarau_I.webp
+legends,legends-popolo-della-foresta-02,Florus l'Avvelenatore,OK (riuso Prima Serie),Florus_I.webp
+legends,legends-popolo-della-foresta-03,Strapparami il Furioso,OK (riuso Prima Serie),Strapparami_I.webp
+legends,legends-popolo-della-foresta-04,Picchiatore,OK (riuso Prima Serie),Picchiatore_I.webp
+legends,legends-popolo-delloceano-01,Lord Poivrons,OK (riuso Prima Serie),Poivrons_I.webp
+legends,legends-popolo-delloceano-02,Medusantica,OK (riuso Prima Serie),Medusantica_I.webp
+legends,legends-popolo-delloceano-03,Martello il Predatore,OK (riuso Prima Serie),Martello_I.webp
+legends,legends-popolo-delloceano-04,Tenaglia il Terribile,OK (riuso Prima Serie),Tenaglia_I.webp
+legends,legends-popolo-del-fuoco-01,Lord Magmion,OK (riuso Prima Serie),Magmion_I.webp
+legends,legends-popolo-del-fuoco-02,Maglio Infuocato,OK (riuso Prima Serie),Maglio_Infuocato_I.webp
+legends,legends-popolo-del-fuoco-03,Aracno il Crudele,OK (riuso Prima Serie),Aracno_I.webp
+legends,legends-popolo-del-fuoco-04,Il Guardiano Urlante,OK (riuso Prima Serie),Guardiano_Urlante_I.webp
