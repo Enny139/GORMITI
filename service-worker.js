@@ -1,11 +1,12 @@
-const CACHE_NAME = 'gormiti-checklist-v48-completo-legends';
+const CACHE_NAME = 'gormiti-checklist-v49-specials-fix';
 const CORE_ASSETS = [
   './',
   './index.html',
   './manifest.webmanifest',
   './artwork-manifest.json',
   './icon-192.png',
-  './icon-512.png'
+  './icon-512.png',
+  './preview/legends-logo.webp'
 ];
 
 self.addEventListener('install', event => {
